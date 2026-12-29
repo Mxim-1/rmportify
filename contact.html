@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | RMPortify</title>
+    <link rel="stylesheet" href="contactCss.css">
+</head>
+<body>
+    <header>
+        <h1>RM<span class="logo-accent">Portify</span></h1>
+        <nav id="nav">
+            <a href="home.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="contact.html" class="active">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Contact: details on the left, form on the right -->
+        <section class="contact">
+            <div class="contact-info">
+                <p class="eyebrow">Contact us</p>
+                <h2>Let's <span class="logo-accent">talk</span></h2>
+                <p class="description">
+                    Want to start your portfolio, or just have a question?
+                    Fill in the form and tell us what you need.
+                </p>
+                <ul>
+                    <li><strong>Email:</strong> hello@rmportify.example</li>
+                    <li><strong>Hours:</strong> Sunday to Thursday, 9:00 - 17:00</li>
+                    <li><strong>Team:</strong> Roni &amp; Maxim</li>
+                </ul>
+            </div>
+
+            <form action="#">
+                <label for="name">Full name</label>
+                <input type="text" id="name" name="name" placeholder="Your name" required>
+
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="you@example.com" required>
+
+                <label for="topic">Topic</label>
+                <select id="topic" name="topic" required>
+                    <option value="">Choose a topic</option>
+                    <option value="start">Start a portfolio</option>
+                    <option value="help">Get help</option>
+                    <option value="other">Something else</option>
+                </select>
+
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5" placeholder="How can we help?" required></textarea>
+
+                <button type="submit">Send message</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 RMPortify. A student project by Roni &amp; Maxim.</p>
+    </footer>
+</body>
+</html>
